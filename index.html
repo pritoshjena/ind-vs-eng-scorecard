@@ -1,0 +1,996 @@
+<!-- Create a table displaying score of cricket players in a match using HTML -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scorecard IND vs ENG</title>
+</head>
+
+<style>
+    body {
+        background-color: #000000;
+        color: #00ff00;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1, h2, h3 {
+        color: #00ff00;
+        text-align: center;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    p {
+        font-size: 1.1em;
+        line-height: 1.6;
+        max-width: 900px;
+        margin: auto;
+        padding: 10px 20px;
+        color: #00ff00;
+    }
+
+    .images {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 30px 0;
+    }
+
+    .images img {
+        width: 45%;
+        max-width: 500px;
+        border-radius: 10px;
+        background-color: #d3d3d3; /* light gray background */
+        padding: 4px;
+    }
+
+    table {
+        width: 95%;
+        margin: 30px auto;
+        border-collapse: collapse;
+        background-color: #121212;
+        color: #00ff00;
+    }
+
+    th, td {
+        padding: 12px 15px;
+        text-align: center;
+        border: 1px solid #ff0000; /* red border lines */
+    }
+
+    th {
+        background-color: #1a0000;
+        color: #ff4d4d;
+    }
+
+    tr:nth-child(even) {
+        background-color: #1a1a1a;
+    }
+
+    tr:hover {
+        background-color: #262626;
+    }
+
+    ul {
+        max-width: 900px;
+        margin: 20px auto;
+        padding-left: 20px;
+        font-size: 1em;
+    }
+
+    ul li {
+        margin-bottom: 8px;
+    }
+
+    @media screen and (max-width: 768px) {
+        .images img {
+            width: 90%;
+        }
+
+        table {
+            font-size: 0.9em;
+        }
+    }
+</style>
+
+
+
+
+<body>
+    <div class="image-container">
+  <img src="https://c.ndtvimg.com/2025-08/hvoksr28_mohammed-siraj-afp_625x300_02_August_25.jpg?im=FeatureCrop,algorithm=dnn,width=806,height=605" height="123" alt="Siraj celebrating">
+  <img src="https://img1.hscicdn.com/image/upload/f_auto,t_ds_wide_w_800,q_50/lsci/db/PICTURES/CMS/401500/401565.6.jpg" height="123" alt="India vs England Match">
+   <img src="https://images.news18.com/ibnlive/uploads/2025/08/India-Vs-England-Live-Score-5th-Test-Day-5-2025-08-dcf1b389b401732850b0b00af784bb64-16x9.jpg?impolicy=website&width=640&height=360" height="123" alt="India vs England Match">
+    <img src="https://www.hindustantimes.com/ht-img/img/2025/08/03/550x309/England-India-Cricket-49_1754237890240_1754237918519.jpg" height="123" alt="India vs England Match">
+     <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/breaking_news/202507/eng-vs-ind-031207735-3x4.jpg?VersionId=SBgfDDZEeY5i5wTaZaI3mhCqptnY43QK" height="123" alt="India vs England Match">
+     <img src="https://images.mykhel.com/img/2025/07/mixcollage-05-jul-2025-03-31-pm-8455-1751709713.jpg" height="123" alt="India vs England Match">
+     <img src="https://www.hindustantimes.com/ht-img/img/2025/07/03/original/AP07-03-2025-000433A-0_1751560097163_1751560109826.jpg" height="123" alt="India vs England Match">
+
+</div>
+    <h1>IND vs ENG DAY 5 </h1>
+    <p>India scripted one of the most dramatic Test victories ever on the final day at The Oval, sealing a famous 6‑run
+        win to level the series 2–2. Here's how they did it ⤵️</p>
+    <h4>🧾 How India Won on the Final Day</h4>
+    <ol>
+        <li>England began Day 5 needing just ~35 runs with four wickets in hand, having set a target of 374 after India
+            posted 396 in their second innings</li>
+        <li>Mohammed Siraj delivered a match-winning spell (5 for 104) on a critical morning, dismissing Jamie Smith,
+            Gus Atkinson, and Jamie Overton to trigger a collapse from 301‑3 to 367 all out</li>
+        <li>Alongside him, Prasidh Krishna produced a crucial spell in the final session, chipping in with vital wickets
+            and sustained pressure </li>
+        <li>Washington Sundar stole the show with a breathtaking last-wicket stand of 39 runs in 25 balls with Prasidh
+            Krishna, scoring 53 off 46—turning a precarious collapse into a defendable total</li>
+        <li>The result was India’s narrowest Test victory ever—by just 6 runs</li>
+    </ol>
+    <h4>🌟 Key Moments & Standouts</h4>
+    <ol>
+        <li>Player of the Match: Mohammed Siraj for his fiery, fearless bowling under pressure</li>
+        <li>Top wicket‑taker of series: Siraj ended with 23 wickets, narrowly outbowling his peers despite injuries and
+            lack of support </li>
+        <li>Series-leveling partnership hero: Washington Sundar’s last-wicket fightback which set up the target India
+            defended with steely nerve</li>
+    </ol>
+
+    <h4>🏁 Final Outcome</h4>
+    <ol>
+        <li>India edged England by just 6 runs in a edge-of-seat finale at The Oval, drawing the series 2‑2 ✔️</li>
+        <li>England had looked poised for victory, but India’s resilience, tactical discipline, and mental strength
+            prevailed — even against a backdrop of injuries and leadership transitions</li>
+        <li>The match will be remembered as one of Test cricket's finest ever finishes </li>
+    </ol>
+
+    <h2>BATTING FIGURE FIRST INNING</h2>
+    <h3>INDIA</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>BATTER</th>
+                <th>SCORE</th>
+                <th>BALLS</th>
+                <th>4s</th>
+                <th>6s</th>
+                <th>SR</th>
+            </tr>
+            <tr>
+                <td>Yashasvi Jaiswal</td>
+                <td>2</td>
+                <td>9</td>
+                <td>0</td>
+                <td>0</td>
+                <td>22.22</td>
+            </tr>
+
+            <tr>
+                <td>Rahul</td>
+                <td>14</td>
+                <td>40</td>
+                <td>1</td>
+                <td>0</td>
+                <td>35.00</td>
+            </tr>
+
+            <tr>
+                <td>Sai Sudharsan</td>
+                <td>38</td>
+                <td>108</td>
+                <td>6</td>
+                <td>0</td>
+                <td>35.19</td>
+            </tr>
+
+            <tr>
+                <td>Shubman Gill (c)</td>
+                <td>21</td>
+                <td>35</td>
+                <td>4</td>
+                <td>0</td>
+                <td>60.00</td>
+            </tr>
+
+            <tr>
+                <td>Karun Nair</td>
+                <td>57</td>
+                <td>109</td>
+                <td>8</td>
+                <td>0</td>
+                <td>52.29</td>
+            </tr>
+
+            <tr>
+                <td>Ravindra Jadeja</td>
+                <td>9</td>
+                <td>13</td>
+                <td>1</td>
+                <td>0</td>
+                <td>69.23</td>
+            </tr>
+
+            <tr>
+                <td>Dhruv Jurel (wk)</td>
+                <td>19</td>
+                <td>40</td>
+                <td>2</td>
+                <td>0</td>
+                <td>47.50</td>
+            </tr>
+
+            <tr>
+                <td>Washington Sundar</td>
+                <td>26</td>
+                <td>55</td>
+                <td>3</td>
+                <td>0</td>
+                <td>47.27</td>
+            </tr>
+
+            <tr>
+                <td>Akash Deep</td>
+                <td>0</td>
+                <td>7</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+
+            <tr>
+                <td>Siraj</td>
+                <td>0</td>
+                <td>4</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+
+            <tr>
+                <td>Prasidh</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+
+            <tr>
+                <td>Extras</td>
+                <td>38</td>
+                <td colspan="4">(b 12, lb 6, w 16, nb 4, p 0)</td>
+            </tr>
+
+            <tr>
+                <td>Total</td>
+                <td>224</td>
+                <td colspan="4">(10 wkts, 69.4 Ov)</td>
+            </tr>
+
+        </thead>
+    </table>
+
+   <h3>ENGLAND</h3> 
+    <table>
+        <thead>
+        <tr>
+        <tr>
+            <th>BATTER</th>
+            <th>SCORE</th>
+            <th>BALLS</th>
+            <th>4s</th>
+            <th>6s</th>
+            <th>SR</th>
+        </tr>
+        </tr>
+        <tr>
+            <td>Zak Crawley</td>
+            <td>64</td>
+            <td>57</td>
+            <td>14</td>
+            <td>0</td>
+            <td>112.28</td>
+        </tr>
+
+        <tr>
+            <td>Duckett</td>
+            <td>43</td>
+            <td>38</td>
+            <td>5</td>
+            <td>2</td>
+            <td>113.16</td>
+        </tr>
+
+        <tr>
+            <td>Ollie Pope (c)</td>
+            <td>22</td>
+            <td>44</td>
+            <td>4</td>
+            <td>0</td>
+            <td>50.00</td>
+        </tr>
+
+        <tr>
+            <td>Root</td>
+            <td>29</td>
+            <td>45</td>
+            <td>6</td>
+            <td>0</td>
+            <td>64.44</td>
+        </tr>
+
+        <tr>
+            <td>Harry Brook</td>
+            <td>53</td>
+            <td>64</td>
+            <td>5</td>
+            <td>1</td>
+            <td>82.81</td>
+        </tr>
+
+        <tr>
+            <td>Jacob Bethell</td>
+            <td>6</td>
+            <td>14</td>
+            <td>1</td>
+            <td>0</td>
+            <td>42.86</td>
+        </tr>
+
+        <tr>
+            <td>Jamie Smith (wk)</td>
+            <td>8</td>
+            <td>22</td>
+            <td>1</td>
+            <td>0</td>
+            <td>36.36</td>
+        </tr>
+
+        <tr>
+            <td>Jamie Overton</td>
+            <td>0</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <td>Gus Atkinson</td>
+            <td>11</td>
+            <td>16</td>
+            <td>2</td>
+            <td>0</td>
+            <td>68.75</td>
+        </tr>
+
+        <tr>
+            <td>Josh Tongue</td>
+            <td>0</td>
+            <td>7</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <td>Chris Woakes</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0.00</td>
+        </tr>
+
+        <tr>
+            <td>Extras</td>
+            <td>11</td>
+            <td colspan="4"> (b 6, lb 2, w 0, nb 3, p 0)</td>
+        </tr>
+
+        <tr>
+            <td>Total</td>
+            <td>247</td>
+            <td colspan="4">(10 wkts, 51.2 Ov)</td>
+        </tr>
+
+
+</thead>
+    </table>
+    <h2>BOLWING FIGURES FIRST INNINGS</h2>
+    <h3>INDIA</h3>
+    <table>
+        <thead>
+        <tr>
+            <th>Bowler</th>
+            <th>O</th>
+            <th>M</th>
+            <th>R</th>
+            <th>W</th>
+            <th>NB</th>
+            <th>WD</th>
+            <th>ECO</th>
+        </tr>
+        <tr>
+            <td>Siraj</td>
+            <td>16.2</td>
+            <td>1</td>
+            <td>86</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>5.30</td>
+        </tr>
+
+        <tr>
+            <td>Akash Deep</td>
+            <td>17</td>
+            <td>0</td>
+            <td>80</td>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+            <td>4.70</td>
+        </tr>
+
+        <tr>
+            <td>Prasidh</td>
+            <td>16</td>
+            <td>1</td>
+            <td>62</td>
+            <td>4</td>
+            <td>2</td>
+            <td>0</td>
+            <td>3.90</td>
+        </tr>
+
+        <tr>
+            <td>Ravindra Jadeja</td>
+            <td>2</td>
+            <td>0</td>
+            <td>11</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>5.50</td>
+        </tr>
+</thead>
+    </table>
+<H3>ENGLAND</H3>
+    <table>
+        <THead>
+            <tr>
+                <th>Bowler</th>
+                <th>O</th>
+                <th>M</th>
+                <th>R</th>
+                <th>W</th>
+                <th>NB</th>
+                <th>WD</th>
+                <th>ECO</th>
+            </tr>
+            <tr>
+                <td>Chris Woakes</td>
+                <td>14</td>
+                <td>1</td>
+                <td>46</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3.30</td>
+            </tr>
+
+            <tr>
+                <td>Gus Atkinson</td>
+                <td>21.4</td>
+                <td>8</td>
+                <td>33</td>
+                <td>5</td>
+                <td>4</td>
+                <td>1</td>
+                <td>1.50</td>
+            </tr>
+
+            <tr>
+                <td>Josh Tongue</td>
+                <td>16</td>
+                <td>4</td>
+                <td>57</td>
+                <td>3</td>
+                <td>0</td>
+                <td>12</td>
+                <td>3.60</td>
+            </tr>
+
+            <tr>
+                <td>Jamie Overton</td>
+                <td>16</td>
+                <td>0</td>
+                <td>66</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3</td>
+                <td>4.10</td>
+            </tr>
+
+            <tr>
+                <td>Jacob Bethell</td>
+                <td>2</td>
+                <td>1</td>
+                <td>4</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>2.00</td>
+            </tr>
+        </THead>
+    </table>
+    <h3>Fall of Wickets (India)</h3>
+    <ul>
+        <li>10-1 (Yashasvi Jaiswal, 3.1)</li>
+        <li>38-2 (Rahul, 15.1)</li>
+        <li>83-3 (Shubman Gill, 27.2)</li>
+        <li>101-4 (Sai Sudharsan, 35.4)</li>
+        <li>123-5 (Ravindra Jadeja, 39.3)</li>
+        <li>153-6 (Dhruv Jurel, 49.3)</li>
+        <li>218-7 (Karun Nair, 66.5)</li>
+        <li>220-8 (Washington Sundar, 67.4)</li>
+        <li>224-9 (Siraj, 69.2)</li>
+        <li>224-10 (Prasidh, 69.4)</li>
+    </ul>
+    <h3>Fall of Wickets (England)</h3>
+    <ul>
+        <li>92-1 (Duckett, 12.5)</li>
+        <li>129-2 (Zak Crawley, 21.1)</li>
+        <li>142-3 (Ollie Pope, 24.4)</li>
+        <li>175-4 (Root, 32.6)</li>
+        <li>195-5 (Jacob Bethell, 36.4)</li>
+        <li>215-6 (Jamie Smith, 42.1)</li>
+        <li>215-7 (Jamie Overton, 42.5)</li>
+        <li>235-8 (Gus Atkinson, 46.5)</li>
+        <li>247-9 (Harry Brook, 51.2)</li>
+    </ul>
+
+    <h2>SECOND INNING</h2>
+    <h3>BATTING <FIGURE>
+    </h3>
+
+    <h3>INDIA</h3>
+    <table>
+        <thead> 
+            <tr>
+                <th>BATTER</th>
+                <th>R</th>
+                <th>B</th>
+                <th>4s</th>
+                <th>6s</th>
+                <th>SR</th>
+            </tr>
+            <tr>
+                <td>Yashasvi Jaiswal</td>
+                <td>118</td>
+                <td>164</td>
+                <td>14</td>
+                <td>2</td>
+                <td>71.95</td>
+            </tr>
+            <tr>
+                <td>Rahul</td>
+                <td>7</td>
+                <td>28</td>
+                <td>1</td>
+                <td>0</td>
+                <td>25.00</td>
+            </tr>
+            <tr>
+                <td>Sai Sudharsan</td>
+                <td>11</td>
+                <td>29</td>
+                <td>1</td>
+                <td>0</td>
+                <td>37.93</td>
+            </tr>
+            <tr>
+                <td>Akash Deep</td>
+                <td>66</td>
+                <td>94</td>
+                <td>12</td>
+                <td>0</td>
+                <td>70.21</td>
+            </tr>
+            <tr>
+                <td>Shubman Gill (c)</td>
+                <td>11</td>
+                <td>9</td>
+                <td>2</td>
+                <td>0</td>
+                <td>122.22</td>
+            </tr>
+            <tr>
+                <td>Karun Nair</td>
+                <td>17</td>
+                <td>32</td>
+                <td>3</td>
+                <td>0</td>
+                <td>53.12</td>
+            </tr>
+            <tr>
+                <td>Ravindra Jadeja</td>
+                <td>53</td>
+                <td>77</td>
+                <td>5</td>
+                <td>0</td>
+                <td>68.83</td>
+            </tr>
+            <tr>
+                <td>Dhruv Jurel (wk)</td>
+                <td>34</td>
+                <td>46</td>
+                <td>4</td>
+                <td>0</td>
+                <td>73.91</td>
+            </tr>
+            <tr>
+                <td>Washington Sundar</td>
+                <td>53</td>
+                <td>46</td>
+                <td>4</td>
+                <td>4</td>
+                <td>115.22</td>
+            </tr>
+            <tr>
+                <td>Siraj</td>
+                <td>0</td>
+                <td>3</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+            <tr>
+                <td>Prasidh</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+
+            <tr>
+            <td>Extras</td>
+            <td>26</td>
+            <td colspan="4">(b 13, lb 5, w 6, nb 2, p 0)</td>
+        </tr>   
+        
+          <tr>
+            <td>Total</td>
+            <td>396</td>
+            <td colspan="4">(10 wkts, 88 Ov)</td>
+        </tr> 
+        </thead>
+    </table>
+<h3>ENGLAND</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>BATTER</th>
+                <th>R</th>
+                <th>B</th>
+                <th>4s</th>
+                <th>6s</th>
+                <th>SR</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Zak Crawley</td>
+                <td>14</td>
+                <td>36</td>
+                <td>2</td>
+                <td>0</td>
+                <td>38.89</td>
+            </tr>
+            <tr>
+                <td>Ben Duckett</td>
+                <td>54</td>
+                <td>83</td>
+                <td>6</td>
+                <td>0</td>
+                <td>65.06</td>
+            </tr>
+            <tr>
+                <td>Ollie Pope (c)</td>
+                <td>27</td>
+                <td>34</td>
+                <td>5</td>
+                <td>0</td>
+                <td>79.41</td>
+            </tr>
+            <tr>
+                <td>Joe Root</td>
+                <td>105</td>
+                <td>152</td>
+                <td>12</td>
+                <td>0</td>
+                <td>69.08</td>
+            </tr>
+            <tr>
+                <td>Harry Brook</td>
+                <td>111</td>
+                <td>98</td>
+                <td>14</td>
+                <td>2</td>
+                <td>113.27</td>
+            </tr>
+            <tr>
+                <td>Jacob Bethell</td>
+                <td>5</td>
+                <td>31</td>
+                <td>1</td>
+                <td>0</td>
+                <td>16.13</td>
+            </tr>
+            <tr>
+                <td>Jamie Smith (wk)</td>
+                <td>2</td>
+                <td>20</td>
+                <td>0</td>
+                <td>0</td>
+                <td>10.00</td>
+            </tr>
+            <tr>
+                <td>Jamie Overton</td>
+                <td>9</td>
+                <td>17</td>
+                <td>2</td>
+                <td>0</td>
+                <td>52.94</td>
+            </tr>
+            <tr>
+                <td>Gus Atkinson</td>
+                <td>17</td>
+                <td>29</td>
+                <td>0</td>
+                <td>1</td>
+                <td>58.62</td>
+            </tr>
+            <tr>
+                <td>Josh Tongue</td>
+                <td>0</td>
+                <td>12</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+            <tr>
+                <td>Chris Woakes</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0.00</td>
+            </tr>
+
+            <tr>
+            <td>Extras</td>
+            <td>23</td>
+            <td colspan="4">(b 2, lb 9, w 11, nb 1, p 0)</td>
+        </tr>  
+
+         <tr>
+            <td>Total</td>
+            <td>367</td>
+            <td colspan="4">(10 wkts, 85.1 Ov)</td>
+        </tr>  
+
+            
+            </thead>
+    </table>
+
+
+    <h3>BOLWING FIGURE</h3>
+<h3>ENGLAND</h3>
+    <table>
+        <thead>
+        <tr>
+            <th>Bowler</th>
+            <th>O</th>
+            <th>M</th>
+            <th>R</th>
+            <th>W</th>
+            <th>NB</th>
+            <th>WD</th>
+            <th>ECO</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Gus Atkinson</td>
+                <td>27</td>
+                <td>3</td>
+                <td>127</td>
+                <td>3</td>
+                <td>2</td>
+                <td>0</td>
+                <td>4.70</td>
+            </tr>
+            <tr>
+                <td>Josh Tongue</td>
+                <td>30</td>
+                <td>4</td>
+                <td>125</td>
+                <td>5</td>
+                <td>0</td>
+                <td>4</td>
+                <td>4.20</td>
+            </tr>
+            <tr>
+                <td>Jamie Overton</td>
+                <td>22</td>
+                <td>2</td>
+                <td>98</td>
+                <td>2</td>
+                <td>0</td>
+                <td>2</td>
+                <td>4.50</td>
+            </tr>
+            <tr>
+                <td>Jacob Bethell</td>
+                <td>4</td>
+                <td>0</td>
+                <td>13</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3.20</td>
+            </tr>
+            <tr>
+                <td>Root</td>
+                <td>5</td>
+                <td>1</td>
+                <td>15</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3.00</td>
+            </tr>
+            </thead>
+    </table>
+<h3>INDIA</h3>
+    <table>
+        <thead> 
+            <tr>
+                <th>Bowler</th>
+                <th>O</th>
+                <th>M</th>
+                <th>R</th>
+                <th>W</th>
+                <th>NB</th>
+                <th>WD</th>
+                <th>ECO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Akash Deep</td>
+                <td>20</td>
+                <td>4</td>
+                <td>85</td>
+                <td>1</td>
+                <td>1</td>
+                <td>10</td>
+                <td>4.20</td>
+            </tr>
+            <tr>
+                <td>Prasidh Krishna</td>
+                <td>27</td>
+                <td>3</td>
+                <td>126</td>
+                <td>4</td>
+                <td>0</td>
+                <td>1</td>
+                <td>4.70</td>
+            </tr>
+            <tr>
+                <td>Mohammed Siraj</td>
+                <td>30.1</td>
+                <td>6</td>
+                <td>104</td>
+                <td>5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>3.40</td>
+            </tr>
+            <tr>
+                <td>Washington Sundar</td>
+                <td>4</td>
+                <td>0</td>
+                <td>19</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>4.80</td>
+            </tr>
+            <tr>
+                <td>Ravindra Jadeja</td>
+                <td>4</td>
+                <td>0</td>
+                <td>22</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>5.50</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Fall of Wickets (India 2nd Innings)</h3>
+    <ul>
+        <li>46-1 (Rahul, 9.5)</li>
+        <li>70-2 (Sai Sudharsan, 17.2)</li>
+        <li>177-3 (Akash Deep, 42.1)</li>
+        <li>189-4 (Shubman Gill, 44.1)</li>
+        <li>229-5 (Karun Nair, 54.3)</li>
+        <li>273-6 (Yashasvi Jaiswal, 64.2)</li>
+        <li>323-7 (Dhruv Jurel, 76.2)</li>
+        <li>357-8 (Ravindra Jadeja, 83.2)</li>
+        <li>357-9 (Siraj, 83.5)</li>
+        <li>396-10 (Washington Sundar, 87.6)</li>
+    </ul>
+
+    <h3>Fall of Wickets (England 2nd Innings)</h3>
+    <ul>
+        <li>50-1 (Zak Crawley, 13.5)</li>
+        <li>82-2 (Ben Duckett, 22.4)</li>
+        <li>106-3 (Ollie Pope, 27.3)</li>
+        <li>301-4 (Harry Brook, 62.4)</li>
+        <li>332-5 (Jacob Bethell, 70.4)</li>
+        <li>337-6 (Joe Root, 72.6)</li>
+        <li>347-7 (Jamie Smith, 77.3)</li>
+        <li>354-8 (Jamie Overton, 79.5)</li>
+        <li>357-9 (Josh Tongue, 82.6)</li>
+        <li>367-10 (Gus Atkinson, 85.1)</li>
+    </ul>
+
+    <h3>MATCH INFO</h3>
+    <table>
+        <tr>
+            <td>Match</td>
+            <td>Date</td>
+            <td>Toss</td>
+            <td>Time</td>
+            <td>Venue</td>
+            <td>Umpires</td>
+            <td>Third Umpire</td>
+            <td>Match Refree</td>
+            <td>English Squard Playing</td>
+            <td>Bench</td>
+            <td>Support Staff</td>
+            <td>India squard Playing</td>
+            <td>Bench</td>
+            <td>Support Staff</td>
+        </tr>
+
+
+        <tr>
+            <td>ENG vs IND, 5th Test, India tour of England, 2025</td>
+            <td>Thursday, July 31, 2025 - Monday, August 04, 2025</td>
+            <td>England won the toss and opt to bowl</td>
+            <td>3:30 PM</td>
+            <td>Kennington Oval, London</td>
+            <td>Ahsan Raza, Kumar Dharmasena</td>
+            <td>Rod Tucker</td>
+            <td>Jeff Crowe</td>
+            <td>Zak Crawley, Ben Duckett, Ollie Pope (c), Joe Root, Harry Brook, Jacob Bethell, Jamie Smith (wk), Chris Woakes, Gus Atkinson, Jamie Overton, Josh Tongue</td>
+            <td>Liam Dawson, Brydon Carse, Jofra Archer, Ben Stokes</td>
+            <td>Paul Collingwood, Jeetan Patel, Brendon McCullum, Marcus Trescothick, Neil Killeen, Tim Southee</td>
+            <td>Yashasvi Jaiswal, KL Rahul, Sai Sudharsan, Shubman Gill (c), Karun Nair, Ravindra Jadeja, Dhruv Jurel (wk), Washington Sundar, Akash Deep, Prasidh Krishna, Mohammed Siraj</td>
+            <td>Shardul Thakur, Kuldeep Yadav, Abhimanyu Easwaran, N Jagadeesan, Arshdeep Singh, Anshul Kamboj</td>
+            <td>Gautam Gambhir, Ryan ten Doeschate, T Dilip, Morne Morkel, Sitanshu Kotak</td>
+        </tr>
+    </table>
+
+
+</body>
+
+</html>
